@@ -1,7 +1,10 @@
 <h1 align="center"> Welcome to the group4_FinalProject wiki! </h1>
 <h2 align="center"> Movie Insight </h2>
 
-Team Members:
+### Motivation
+This software assists with evaluating new movies and users can straightforwardly make a decision whether to order a tickets in advance or wait until it appears on Netflix.
+
+### Team Members:
 1. _**Jessie Dowding**_ - **PM** - 
 jdowding@csumb.edu
 **Git:** JessDF
