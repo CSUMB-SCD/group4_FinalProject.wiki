@@ -19,4 +19,5 @@
 
 ## Database Shcema
 
+[[images/diagram.png]]
 
