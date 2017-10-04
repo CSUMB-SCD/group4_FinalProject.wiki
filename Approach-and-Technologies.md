@@ -19,4 +19,3 @@
 
 ## Database Shcema
 
-(http://i1174.photobucket.com/albums/r618/philemmons/screenshot__93%20beta__zpsas7ytfo7.png)
