@@ -21,5 +21,7 @@
 
 [[images/diagram.png]]
 
+[[images/Database.jpg]]
+
 ## Database Schema
 ![Database](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/Database.jpg)
