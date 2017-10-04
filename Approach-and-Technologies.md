@@ -17,7 +17,7 @@
 
 **User Login:** Create account (Username, password). Once created, it will be stored in our database. When people log in, their username/password will be verified and checked that it’s in our database.
 
-## Database Shcema
+## System Schema
 
 [[images/diagram.png]]
 
