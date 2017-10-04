@@ -10,8 +10,8 @@
 
 | Title | Description |
 | ----- | ----------- |
-| New Users sign up to use the app | New User access the app for the first time.<br>
-App request name and email address<br>
-New User enters info.<br>
-App accepts New User info and stores in database along with an ID<br>
-App displays New User info has been accepted. |
+| New Users sign up to use the app | New User access the app for the first time. |
+App request name and email address |
+New User enters info. |
+App accepts New User info and stores in database along with an ID |
+App displays New User info has been accepted. <br>
