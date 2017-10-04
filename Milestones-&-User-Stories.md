@@ -6,7 +6,7 @@
 | Milestone 2 | Beginning of November - Big Features | During the first half of November, our team will be working on wrapping up the biggest chunk of our website - predicting the movie’s success and ratings via user input. These few weeks will be used to finish up the predictions. <br> User stories integration based on priority _**(See User Stories)**_ <br> We will also store and output the user’s previous searches and results on a separate page for them to review.|
 | Milestone 3 |  End of November - Finishing touches | We will spend the last two weeks of school fixing any bugs that we’ve found and ensuring that the website is user-friendly and easy to navigate. <br> We will also take this time to style the website and clean it up.|
 
-<h2align="center"> User Stories </h2>
+<h2 align="center"> User Stories </h2>
 
 | | Title | Description |
 | -- | ----- | ----------- |
