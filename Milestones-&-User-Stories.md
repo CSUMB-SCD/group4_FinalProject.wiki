@@ -21,4 +21,4 @@
 | 9. | Favorite Predictions | On predictions, there will be a star button allowing the user to favorite a prediction <br> If the user is not logged in then the star button will take them to register or log in <br> If they are logged in it will save the prediction and the user can easily view them on their profile later on. <br> There can be rankings on most favorites and such. |
 | 10. | Commenting on the predictions |Once a person enters in a message, the system will check if the message has any vulgar words <br> The system will then identify where the vulgar word(s)  <br> If a vulgar word is found it will replace that message from the chat or comment area if a “changing message”, it also has to save its index in the chat/comment area <br> Once the word(s) are found it will remove it from the message and then it will replace it with something else. “****” (depending on how characters it word has)  <br> Once all of the words have been censored out, the system will place the revised message back to its original spot |
 
-![Database](https://ibb.co/g75Kqb)
+![Database](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/Database.jpg)
