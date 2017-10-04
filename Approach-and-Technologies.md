@@ -21,5 +21,5 @@
 
 [[images/diagram.png]]
 
-
+## Database
 ![Database](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/Database.jpg)
