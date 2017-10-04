@@ -19,4 +19,3 @@
 
 ## Database Shcema
 
-![database](https://drive.google.com/file/d/0B108bGX0vgauOG54Y3UwTTRtVE0/view?usp=sharing)
