@@ -1,4 +1,4 @@
-## Milestones
+<h2 align="center"> Milestones </h2>
 
 | | Date | Description|
 | ------ | ----------- | ----------- |
