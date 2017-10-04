@@ -12,7 +12,7 @@ jdowding@csumb.edu
 2. _**Regie Daquioag**_ - **Software Engineer** - rdaquiong@csumb.edu 
 **Git:** Regie-Daquioag
 **Slack:** Regie Daquioag 
-3. _**Phillip T. Emmons**_ - **QA Manager** -
+3. _**Phillip T. Emmons**_ - **QA** -
 pemmons@csumb.edu
 **Git:** philemmons
 **Slack:** pemmons
