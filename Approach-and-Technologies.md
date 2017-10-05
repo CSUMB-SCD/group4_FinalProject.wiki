@@ -1,4 +1,4 @@
-## Approach and Technologies
+<h2 align="center"> Approach and Technologies </h2>
 
 **Technologies:** Application will be programmed on Cloud9 using node.js in conjunction with PHP. Our application logic will be implemented in Node.js and will run on Heroku. 
 
