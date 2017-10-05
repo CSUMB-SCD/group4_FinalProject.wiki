@@ -9,7 +9,7 @@ This software assists with evaluating new movies and users can straightforwardly
 jdowding@csumb.edu
 **Git:** JessDF
 **Slack:** jdowding
-2. _**Regie Daquioag**_ - **Software Engineer** - rdaquiong@csumb.edu 
+2. _**Regie Daquioag**_ - **System Engineer** - rdaquiong@csumb.edu 
 **Git:** Regie-Daquioag
 **Slack:** Regie Daquioag 
 3. _**Phillip T. Emmons**_ - **QA** -
