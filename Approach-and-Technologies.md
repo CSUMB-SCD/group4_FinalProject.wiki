@@ -8,7 +8,7 @@
 
 **Web client:**  jQuery/JS/HTML5/CSS will be used for dynamic interactive user experience.
 
-**Searches:** We will be implementing the Bootstrap Table With Sorting, Searching and Paging using dataTable.js (Responsive) for user searches. As it is built on Bootstrap and will enable responsive searches.
+**Searches:** We will be implementing the Bootstrap Table With Sorting, Searching and Paging using dataTable.js  for user searches. As it is built on Bootstrap and will enable responsive searches.
 
 
 
