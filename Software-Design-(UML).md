@@ -1,1 +1,1 @@
-<h2>  Software Design (UML) </h2>
+<h2 align="center">  Software Design (UML) </h2>
