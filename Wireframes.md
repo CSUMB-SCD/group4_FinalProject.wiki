@@ -1,8 +1,8 @@
 <h2 align="center"> Wireframes </h2>
-## 8 wireframes
-<br>
+#### 8 wireframes
+
 ### Site Map
-![Site Map](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/siteMap.PNG)
+![SiteMap](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/siteMap.PNG)
 
 ### Admin
 ![Admin](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/admin.PNG)
