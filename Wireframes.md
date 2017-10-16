@@ -1,5 +1,5 @@
 <h2 align="center"> Wireframes </h2>
-#### 8 wireframes
+8 wireframes
 
 ### Site Map
 ![SiteMap](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/siteMap.PNG)
