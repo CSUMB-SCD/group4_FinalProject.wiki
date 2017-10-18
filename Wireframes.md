@@ -1,6 +1,6 @@
 <h2 align="center"> Wireframes </h2>
 8 wireframes
-Link to PDF with all Wireframes/ Diagrams: [As of 11:38 AM Oct 18th](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/Movie%20Insights.pdf)
+Link to PDF with all Wireframes/ Diagrams <a href="https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/Movie%20Insights.pdf">[As of 11:38AM Oct 18]</a>
 
 ### Site Map
 ![SiteMap](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/siteMap.PNG)
