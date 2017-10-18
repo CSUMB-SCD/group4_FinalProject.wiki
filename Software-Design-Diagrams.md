@@ -3,7 +3,9 @@
 Use Case, Activity, Class, Sequence UML diagrams 
 
 ### 2 UML Diagrams
-![UMLS](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/TwoUMLs.PNG)
+![UMLS](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/UML1.PNG)
+
+![UMLS](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/UML2.PNG)
 
 ### 2 Class Diagrams
 ![class1](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/classDiagram1.PNG)
