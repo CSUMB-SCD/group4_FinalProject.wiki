@@ -24,4 +24,4 @@ The above diagram demonstrates how the user creates an account, logs in, and can
 The above diagram demonstrates the processes and messages between pages and the system when a user wants to search for movie predictions.
 
 ### Overall Activity Diagram
- 
+ [[images/Overall activity diagram.png]]
