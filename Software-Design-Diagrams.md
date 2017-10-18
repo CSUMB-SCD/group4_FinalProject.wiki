@@ -14,4 +14,11 @@ The above diagram demonstrates how the site will be able to interact with the di
 
 The above diagram demonstrates how the classes for determining the predictions of the movie's success will interact with not only the database but the api as well.
 
+### 3 Sequence Diagrams
+![Sequence 1](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/logincreate.png)
 
+The above diagram demonstrates how the user creates an account, logs in, and can edit their profile.
+
+![Sequence 2](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/searchStuff.png)
+
+The above diagram demonstrates the processes and messages between pages and the system when a user wants to search for movie predictions.
