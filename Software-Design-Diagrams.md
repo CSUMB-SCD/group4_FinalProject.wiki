@@ -22,3 +22,6 @@ The above diagram demonstrates how the user creates an account, logs in, and can
 ![Sequence 2](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/searchStuff.png)
 
 The above diagram demonstrates the processes and messages between pages and the system when a user wants to search for movie predictions.
+
+### Overall Activity Diagram
+ 
