@@ -13,3 +13,7 @@ The above diagram demonstrates how the site will be able to interact with the di
 ![class2](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/classDiagram2.PNG)
 
 The above diagram demonstrates how the classes for determining the predictions of the movie's success will interact with not only the database but the api as well.
+
+### Integration Testing and Development Environment
+![integrationTesting](https://github.com/CSUMB-SCD/group4_FinalProject/blob/master/images/integrationTesting.PNG)
+
