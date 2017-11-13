@@ -5,14 +5,14 @@
 This software assists with evaluating new movies and users can straightforwardly make a decision whether to order a tickets in advance or wait until it appears on Netflix.
 
 ### Team Members:
-1. _**Jessie Dowding**_ - **PM** - 
+1. _**Jessie Dowding**_ - **Project Manager** - 
 jdowding@csumb.edu
 **Git:** JessDF
 **Slack:** jdowding
 2. _**Regie Daquioag**_ - **System Engineer** - rdaquiong@csumb.edu 
 **Git:** Regie-Daquioag
 **Slack:** Regie Daquioag 
-3. _**Phillip T. Emmons**_ - **QA** -
+3. _**Phillip T. Emmons**_ - **Quality Assurance** -
 pemmons@csumb.edu
 **Git:** philemmons
 **Slack:** pemmons
