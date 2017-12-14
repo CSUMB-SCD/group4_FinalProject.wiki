@@ -6,7 +6,11 @@
 |        | More Info          | Description  |
 | ------------- |:-------------:| -----:|
 | Testing PHP    | https://phpunit.de/getting-started.html | A PHP Archive (PHAR) that contains everything you need in order to use PHPUnit |
-| Testing JQuery     | https://github.com/chaijs/chai-jquery     |   chai-jquery is an extension to the chai assertion library that provides a set of jQuery-specific assertions |
+| Testing JQuery (trying)   | https://github.com/chaijs/chai-jquery     |   chai-jquery is an extension to the chai assertion library that provides a set of jQuery-specific assertions |
+
+* In general, throughout our code we also included alerts and if/else statements to ensure we were getting the correct data.
+* On each of our forum items, we ensured there was validation. For example, when the user is creating an account.
+* Also, on the "My Predictions page" - we have a pop up that appears only if you aren't logged in.
 
 ### PHP Unit Set Up
 ➜ wget https://phar.phpunit.de/phpunit.phar
