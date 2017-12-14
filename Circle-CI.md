@@ -2,7 +2,7 @@
 
 ### Process
 
-|        | Link          | Description  |
+|        | More Info          | Description  |
 | ------------- |:-------------:| -----:|
 | Testing PHP    | https://phpunit.de/getting-started.html | A PHP Archive (PHAR) that contains everything you need in order to use PHPUnit |
 | Testing JQuery     | https://github.com/chaijs/chai-jquery     |   chai-jquery is an extension to the chai assertion library that provides a set of jQuery-specific assertions |
