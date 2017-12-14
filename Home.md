@@ -21,6 +21,6 @@ pemmons@csumb.edu
 **Slack:** shabashiki
 
 ### Links:
-* Chat App Github: github.com/philemmons/hw5-group4
-* Heroku Link: movie-insights.herokuapp.com
-* Final Presentation Link: bit.ly/2ABJ4Ke
+* Chat App Github: [https://github.com/philemmons/hw5-group4](https://github.com/philemmons/hw5-group4)
+* Heroku Link: [movie-insights.herokuapp.com](movie-insights.herokuapp.com)
+* Final Presentation Link: [Shortened link](bit.ly/2ABJ4Ke)
