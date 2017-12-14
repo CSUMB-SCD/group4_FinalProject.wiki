@@ -19,3 +19,8 @@ pemmons@csumb.edu
 4. _**Samba Diallo**_ - **Software Architect** - sdiallo@csumb.edu
 **Git:** SambaDialloB
 **Slack:** shabashiki
+
+### Links:
+* Chat App Github: github.com/philemmons/hw5-group4
+* Heroku Link: movie-insights.herokuapp.com
+* Final Presentation Link: bit.ly/2ABJ4Ke
