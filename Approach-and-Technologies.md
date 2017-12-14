@@ -1,6 +1,6 @@
 <h2 align="center"> Approach and Technologies </h2>
 
-**Technologies:** Application will be programmed on Cloud9 using JavaScript and JQuery in conjunction with PHP. Our application logic will be implemented in JavaScript/PHP and will run on Heroku. For our database - we used JawsDB - Database(databites) to create, edit, and save reusable queries against your provisioned server. Databites are a custom, zero-hassle reporting solution for your database right out of the box. This also allowed us to have a persistent connection that wouldn't log out.
+**Technologies:** Application will be programmed on Cloud9 using JavaScript and JQuery in conjunction with PHP. Our application logic will be implemented in JavaScript/PHP and will run on Heroku. For our database we used JawsDB - Database(databites) to create, edit, and save reusable queries against your provisioned server. Databites are a custom, zero-hassle reporting solution for your database right out of the box. This also allowed us to have a persistent connection that wouldn't log out.
 
 **Platform:** Our website will be pushed onto Heroku as it has automatic deployment features, scalability, analytical data, and developer focused.
 
