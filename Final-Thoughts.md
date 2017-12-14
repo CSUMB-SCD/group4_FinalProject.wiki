@@ -1,11 +1,12 @@
 ### What we learned
 * We learned that data-mining was more complex-ed and outside of our scoop of knowledge. It would require >4 months of researching into data-mining to be able to do what we wanted.
 * It would also require more information than what our API was giving us.
-* Learned Angular JS, React, PHP, Unit Testing, CircleCi integration, duel chain.
+* Learned Angular JS, React, PHP, Unit Testing, CircleCi integration, PHPUnit, and tool chaining.
 
 ### Known Issues
 * Our chat app is slow to load on the first time as it's in "sleep mode".
-* Node.js compatibility with PHP.
+* Node.js and Jade compatibility with PHP.
+* my_prediction DB table needs to be normalized.
 
 ### How to Improve
 * Although we communicated via slack, we should've meet in person more often.
