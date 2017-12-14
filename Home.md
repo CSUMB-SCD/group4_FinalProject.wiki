@@ -22,5 +22,5 @@ pemmons@csumb.edu
 
 ### Links:
 * Chat App Github: [https://github.com/philemmons/hw5-group4](https://github.com/philemmons/hw5-group4)
-* Heroku Link: [movie-insights.herokuapp.com](movie-insights.herokuapp.com)
-* Final Presentation Link: [Shortened link](bit.ly/2ABJ4Ke)
+* Heroku Link: [movie-insights.herokuapp.com](https://movie-insights.herokuapp.com/)
+* Final Presentation Link: [Shortened link](https://docs.google.com/presentation/d/1H0UFPuUog-7AVGv61bE956aluaQakZYchaUoH1l4MR0/edit)
