@@ -24,4 +24,4 @@ pemmons@csumb.edu
 * Chat App Github: [https://github.com/philemmons/hw5-group4](https://github.com/philemmons/hw5-group4)
 * Heroku Link: [movie-insights.herokuapp.com](https://movie-insights.herokuapp.com/)
 * Final Presentation Link: [Shortened link](https://docs.google.com/presentation/d/1H0UFPuUog-7AVGv61bE956aluaQakZYchaUoH1l4MR0/edit)
-* Circle Ci Link: [https://circleci.com/gh/CSUMB-SCD/group4_FinalProject/tree/unit_test](https://circleci.com/gh/CSUMB-SCD/group4_FinalProject/tree/unit_test)
+* Circle Ci Link: [https://circleci.com/gh/CSUMB-SCD/group4_FinalProject](https://circleci.com/gh/CSUMB-SCD/group4_FinalProject)
